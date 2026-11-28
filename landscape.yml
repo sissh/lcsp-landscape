@@ -9,13 +9,13 @@ landscape:
           name: Proxmox
           project: interne
           logo: proxmox.svg
-          homepage_url: https://gazanie.lcsp.intra:8006
+          homepage_url: https://gazanie.supinfra.fr:8006
           description: "Gazanie (noeud) - une des interface de gestion des machines virtuelles"
         - item:
           name: Zabbix
           project: interne
           logo: zabbix.svg
-          homepage_url: http://zabbix-server.lcsp.intra:8080/
+          homepage_url: https://zabbix.supinfra.fr/
           description: "Dashboard pour la supervision des métriques globales du laboratoire (performance)"
         - item:
           name: Wazuh
@@ -30,7 +30,7 @@ landscape:
           name: Wisemapping
           project: interne
           logo: wisemapping.svg
-          homepage_url: http://wise-mapping.lcsp.intra/
+          homepage_url: https://maps.supinfra.fr/
           description: "Carte interactive (mindmap) des ressources du laboratoire"
 
   - category:
@@ -43,13 +43,13 @@ landscape:
           name: GitLab
           project: interne
           logo: gitlab.svg
-          homepage_url: http://gitlab.lcsp.intra/
+          homepage_url: https://gitlab.supinfra.fr/
           description: "Gestion des dépôts des projets"
         - item:
           name: Teampass
           project: interne
           logo: teampass.svg
-          homepage_url: http://teampass.lcsp.intra/
+          homepage_url: https://teampass.supinfra.fr/
           description: "Gestion des MDP"
     - subcategory:
       name: Communication
