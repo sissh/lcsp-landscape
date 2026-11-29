@@ -6,7 +6,7 @@
 
 foundation: LCSP
 
-url: http://127.0.0.1:8000
+url: https://landscape.supinfra.fr
 
 colors:
   color1: "rgba(35, 28, 45, 1)"
