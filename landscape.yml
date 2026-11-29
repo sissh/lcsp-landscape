@@ -6,11 +6,47 @@ landscape:
       name: Outils infrastructure
       items:
         - item:
-          name: Proxmox
+          name: authentik
+          project: interne
+          logo: authentik.svg
+          homepage_url: https://auth.supinfra.fr/
+          description: "Comptes du laboratoire et connexion unique (SSO) aux outils"
+        - item:
+          name: Proxmox - Gazanie
           project: interne
           logo: proxmox.svg
           homepage_url: https://gazanie.supinfra.fr:8006
           description: "Gazanie (noeud) - une des interface de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Tournesol
+          project: interne
+          logo: proxmox.svg
+          homepage_url: https://tournesol.supinfra.fr:8006
+          description: "Tournesol (noeud) - une des interface de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Lys
+          project: interne
+          logo: proxmox.svg
+          homepage_url: https://lys.supinfra.fr:8006
+          description: "Lys (noeud) - une des interface de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Lilas
+          project: interne
+          logo: proxmox.svg
+          homepage_url: https://lilas.supinfra.fr:8006
+          description: "Lilas (noeud) - une des interface de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Rose
+          project: interne
+          logo: proxmox.svg
+          homepage_url: https://rose.supinfra.fr:8006
+          description: "Rose (noeud) - une des interface de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Pivoine
+          project: interne
+          logo: proxmox.svg
+          homepage_url: https://pivoine.supinfra.fr:8006
+          description: "Pivoine (noeud) - une des interface de gestion des machines virtuelles"
         - item:
           name: Zabbix
           project: interne
@@ -32,6 +68,18 @@ landscape:
           logo: wisemapping.svg
           homepage_url: https://maps.supinfra.fr/
           description: "Carte interactive (mindmap) des ressources du laboratoire"
+        - item:
+          name: Wisemapping - Carte publique
+          project: interne
+          logo: wisemapping.svg
+          homepage_url: https://maps.supinfra.fr/c/maps/16/public
+          description: "Carte mentale du laboratoire en lecture seule, consultable sans VPN"
+        - item:
+          name: Wiki.js
+          project: interne
+          logo: wikijs.svg
+          homepage_url: https://wiki.supinfra.fr/
+          description: "Wiki du laboratoire : documentation interne"
 
   - category:
     name: Collaboration et Communication
