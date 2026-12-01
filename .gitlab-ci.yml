@@ -41,6 +41,12 @@ build-job:
     - curl --proto '=https' --tlsv1.2 -LsSf https://github.com/cncf/landscape2/releases/download/v1.1.0/landscape2-installer.sh | sh
     - source $HOME/.cargo/env
     - landscape2 build --data-file $CI_PROJECT_DIR/landscape.yml --settings-file $CI_PROJECT_DIR/settings.yml --logos-path $CI_PROJECT_DIR/hosted_logos --output-dir $CI_PROJECT_DIR/output_landscape
+    # Le serveur n'envoie pas de Cache-Control : après un déploiement, le navigateur peut garder
+    # l'ancien data/full.json, et le détail des éléments nouveaux ou déplacés charge alors à l'infini.
+    # shortcut: ne couvre que data/full.json, à retirer si le proxy pose "Cache-Control: no-cache" sur / et /data/*.
+    - sed -i 's#fetch("./data/full.json")#fetch("./data/full.json",{cache:"no-cache"})#' output_landscape/assets/index-*.js
+    # Échoue si une autre version de landscape2 change ce code et que le correctif ne s'applique plus.
+    - grep -q 'full.json",{cache:"no-cache"}' output_landscape/assets/index-*.js
   # Le site passe par les artifacts plutôt que par un chemin partagé sous $HOME :
   # deploy-prod ne dépend donc pas du répertoire de travail laissé par build-job.
   artifacts:

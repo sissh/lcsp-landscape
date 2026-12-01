@@ -34,7 +34,7 @@ featured_items:
 
 footer:
   links:
-    gitlab: "http://10.201.24.220"
+    gitlab: "https://gitlab.supinfra.fr/"
     linkedin: "https://www.linkedin.com/company/laboratoire-cybersecurite-supinfo-paris"
   logo: "hosted_logos/lcsp.svg"
 
@@ -49,7 +49,7 @@ groups:
 
 header:
   links:
-    gitlab: "http://10.201.24.220"
+    gitlab: "https://gitlab.supinfra.fr/"
   logo: "hosted_logos/lcsp.svg"
 
 screenshot_width: 1500
