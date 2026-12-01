@@ -12,42 +12,6 @@ landscape:
           homepage_url: https://auth.supinfra.fr/
           description: "Comptes du laboratoire et connexion unique (SSO) aux outils"
         - item:
-          name: Proxmox - Gazanie
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://gazanie.supinfra.fr:8006
-          description: "Gazanie (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
-          name: Proxmox - Tournesol
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://tournesol.supinfra.fr:8006
-          description: "Tournesol (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
-          name: Proxmox - Lys
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://lys.supinfra.fr:8006
-          description: "Lys (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
-          name: Proxmox - Lilas
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://lilas.supinfra.fr:8006
-          description: "Lilas (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
-          name: Proxmox - Rose
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://rose.supinfra.fr:8006
-          description: "Rose (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
-          name: Proxmox - Pivoine
-          project: interne
-          logo: proxmox.svg
-          homepage_url: https://pivoine.supinfra.fr:8006
-          description: "Pivoine (noeud) - une des interface de gestion des machines virtuelles"
-        - item:
           name: Zabbix
           project: interne
           logo: zabbix.svg
@@ -57,8 +21,47 @@ landscape:
           name: Wazuh
           project: interne
           logo: wazuh.svg
-          homepage_url: https://wazuh.lcsp.intra/
+          homepage_url: https://wazuh.supinfra.fr/
           description: "Dashboard pour la supervision de la sécurité du laboratoire (alertes)"
+    - subcategory:
+      name: Hyperviseurs
+      items:
+        - item:
+          name: Proxmox - Gazanie
+          project: interne
+          logo: gazanie.svg
+          homepage_url: https://gazanie.supinfra.fr:8006
+          description: "Gazanie (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Tournesol
+          project: interne
+          logo: tournesol.svg
+          homepage_url: https://tournesol.supinfra.fr:8006
+          description: "Tournesol (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Lys
+          project: interne
+          logo: lys.svg
+          homepage_url: https://lys.supinfra.fr:8006
+          description: "Lys (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Lilas
+          project: interne
+          logo: lilas.svg
+          homepage_url: https://lilas.supinfra.fr:8006
+          description: "Lilas (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Rose
+          project: interne
+          logo: rose.svg
+          homepage_url: https://rose.supinfra.fr:8006
+          description: "Rose (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Pivoine
+          project: interne
+          logo: pivoine.svg
+          homepage_url: https://pivoine.supinfra.fr:8006
+          description: "Pivoine (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
     - subcategory:
       name: Documentation
       items:
@@ -70,7 +73,7 @@ landscape:
           description: "Carte interactive (mindmap) des ressources du laboratoire"
         - item:
           name: Wisemapping - Carte publique
-          project: interne
+          project: externe
           logo: wisemapping.svg
           homepage_url: https://maps.supinfra.fr/c/maps/16/public
           description: "Carte mentale du laboratoire en lecture seule, consultable sans VPN"
@@ -128,11 +131,23 @@ landscape:
           homepage_url: https://tryhackme.com/
           description: "Plateforme d'apprentissage en cybersécurité. Contient des cours interactifs."
         - item:
-          name: ANSSI
+          name: EBIOS Risk Manager - MooC
+          project: externe
+          logo: ebios.svg
+          homepage_url: https://lms.club-ebios.org/
+          description: "Formation gratuite sur la gestion des risques conçue par le Club EBIOS en partenariat avec l'ANSSI."
+        - item:
+          name: SecNumacadémie
           project: externe
           logo: anssi.svg
-          homepage_url: https://cyber.gouv.fr/publications
-          description: "Publications de l'ANSSI, l'Agence Nationale de la Sécurité des Systèmes d'Information."
+          homepage_url: https://secnumacademie.gouv.fr/
+          description: "MOOC gratuit de l'ANSSI pour acquérir les bases de la sécurité numérique."
+        - item:
+          name: Web Security Academy
+          project: externe
+          logo: burpsuite.svg
+          homepage_url: https://portswigger.net/web-security
+          description: "Cours et laboratoires gratuits de PortSwigger sur la sécurité web (XSS, SQLi, SSRF...)."
     - subcategory:
       name: Challenges
       items:
@@ -141,16 +156,64 @@ landscape:
           project: externe
           logo: rootme.svg
           homepage_url: https://www.root-me.org/?lang=fr
-          description: "Plateforme d'apprentissage pratique en cybersécurité. Contient plusieurs types de challenges à difficulté varié."
+          description: "Plateforme d'apprentissage pratique en cybersécurité. Contient plusieurs types de challenges à difficulté variée."
         - item:
           name: Hackropole
           project: externe
           logo: hackropole.svg
           homepage_url: https://hackropole.fr/fr/
-          description: "Regroupement des epreuves du France Cybersecurity Challenge, un CTF organisé par l'ANSSI. Idéal pour s'entraîner aux événements CTF."
+          description: "Regroupement des épreuves du France Cybersecurity Challenge, un CTF organisé par l'ANSSI. Idéal pour s'entraîner aux événements CTF."
+        - item:
+          name: Hack The Box
+          project: externe
+          logo: hackthebox.svg
+          homepage_url: https://www.hackthebox.com/
+          description: "Machines vulnérables et challenges offensifs, avec des parcours de cours sur HTB Academy."
+        - item:
+          name: CTFtime
+          project: externe
+          logo: ctftime.svg
+          homepage_url: https://ctftime.org/
+          description: "Calendrier des compétitions CTF, classements des équipes et write-ups."
     - subcategory:
       name: Outils
       items:
+        - item:
+          name: Kali Linux
+          project: externe
+          logo: kali.svg
+          homepage_url: https://www.kali.org/
+          description: "Distribution Linux livrée avec plusieurs outils de cybersécurité."
+        - item:
+          name: CyberChef
+          project: externe
+          logo: cyberchef.svg
+          homepage_url: https://gchq.github.io/CyberChef/
+          description: "Couteau suisse en ligne pour encoder, décoder, chiffrer et analyser des données."
+        - item:
+          name: Wireshark
+          project: externe
+          logo: wireshark.svg
+          homepage_url: https://www.wireshark.org/
+          description: "Analyseur de trafic réseau, capture et inspection de paquets."
+        - item:
+          name: Burp Suite
+          project: externe
+          logo: burpsuite.svg
+          homepage_url: https://portswigger.net/burp/communitydownload
+          description: "Proxy d'interception pour l'audit d'applications web (édition Community gratuite)."
+        - item:
+          name: Metasploit
+          project: externe
+          logo: metasploit.svg
+          homepage_url: https://www.metasploit.com/
+          description: "Framework d'exploitation pour les tests d'intrusion."
+        - item:
+          name: VirusTotal
+          project: externe
+          logo: virustotal.svg
+          homepage_url: https://www.virustotal.com/
+          description: "Analyse de fichiers, URLs et domaines suspects par de nombreux antivirus."
         - item:
           name: FrenchBreaches
           project: externe
@@ -158,20 +221,29 @@ landscape:
           homepage_url: https://frenchbreaches.com/
           description: "Outil listant les fuites de données en France."
         - item:
-          name: Kali Linux
-          project: externe
-          logo: kali.svg
-          homepage_url: https://www.kali.org/
-          description: "Distribution Linux livré avec plusieurs outils de cybersécurité."
-        - item:
-          name: EBIOS Risk Manager - MooC
-          project: externe
-          logo: ebios.svg
-          homepage_url: https://lms.club-ebios.org/
-          description: "Formation gratuite sur la gestion des risques conçu par le Club EBIOS en parteneriat avec l'ANSSI."
-        - item:
           name: Have I Been Pwned
           project: externe
           logo: haveibeenpwned.svg
           homepage_url: https://haveibeenpwned.com/
-          description: "Outil permettant de trouver si une adresse email ou un son mot de passe figure dans une fuite de donnée."
+          description: "Outil permettant de savoir si une adresse email ou un mot de passe figure dans une fuite de données."
+    - subcategory:
+      name: Veille et référentiels
+      items:
+        - item:
+          name: ANSSI
+          project: externe
+          logo: anssi.svg
+          homepage_url: https://cyber.gouv.fr/publications
+          description: "Publications de l'ANSSI, l'Agence Nationale de la Sécurité des Systèmes d'Information."
+        - item:
+          name: CERT-FR
+          project: externe
+          logo: anssi.svg
+          homepage_url: https://www.cert.ssi.gouv.fr/
+          description: "Alertes et avis de sécurité du CERT-FR (ANSSI) sur les vulnérabilités en cours."
+        - item:
+          name: OWASP Top 10
+          project: externe
+          logo: owasp.svg
+          homepage_url: https://owasp.org/www-project-top-ten/
+          description: "Référentiel des 10 risques de sécurité les plus critiques pour les applications web."
