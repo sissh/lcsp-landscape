@@ -1,9 +1,9 @@
 include:
-  - component: $CI_SERVER_FQDN/infra/runner-manager/provision@1.2.0
+  - component: $CI_SERVER_FQDN/infra/runner-manager/provision@v1.3.0
     inputs:
       executor: shell
       install_docker: "false"
-      provisioner_image: registry.lcsp.intra/infra/runner-manager/provisioner:1.2.0
+      provisioner_image: registry.lcsp.intra/infra/runner-manager/provisioner:v1.3.0
       ct_bridge: vmbr2
       ct_cpu: "1"
       ct_ram: "2048"
