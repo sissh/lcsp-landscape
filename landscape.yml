@@ -67,7 +67,7 @@ landscape:
           project: interne
           logo: marguerite.svg
           homepage_url: https://marguerite.supinfra.fr:8006
-          description: "Marguerite (hyperviseur GPU, 192.168.10.10) - une des interfaces de gestion des machines virtuelles"
+          description: "Marguerite (hyperviseur GPU) - une des interfaces de gestion des machines virtuelles"
     - subcategory:
       name: Documentation
       items:
