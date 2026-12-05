@@ -62,6 +62,12 @@ landscape:
           logo: pivoine.svg
           homepage_url: https://pivoine.supinfra.fr:8006
           description: "Pivoine (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Marguerite
+          project: interne
+          logo: marguerite.svg
+          homepage_url: https://marguerite.supinfra.fr:8006
+          description: "Marguerite (hyperviseur GPU) - une des interfaces de gestion des machines virtuelles"
     - subcategory:
       name: Documentation
       items:
