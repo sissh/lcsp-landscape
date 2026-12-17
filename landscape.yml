@@ -27,12 +27,6 @@ landscape:
       name: Hyperviseurs
       items:
         - item:
-          name: Proxmox - Gazanie
-          project: interne
-          logo: gazanie.svg
-          homepage_url: https://gazanie.supinfra.fr:8006
-          description: "Gazanie (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
-        - item:
           name: Proxmox - Tournesol
           project: interne
           logo: tournesol.svg
@@ -45,17 +39,23 @@ landscape:
           homepage_url: https://lys.supinfra.fr:8006
           description: "Lys (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
         - item:
-          name: Proxmox - Lilas
+          name: Proxmox - Gazanie
           project: interne
-          logo: lilas.svg
-          homepage_url: https://lilas.supinfra.fr:8006
-          description: "Lilas (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+          logo: gazanie.svg
+          homepage_url: https://gazanie.supinfra.fr:8006
+          description: "Gazanie (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
         - item:
           name: Proxmox - Rose
           project: interne
           logo: rose.svg
           homepage_url: https://rose.supinfra.fr:8006
           description: "Rose (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Lilas
+          project: interne
+          logo: lilas.svg
+          homepage_url: https://lilas.supinfra.fr:8006
+          description: "Lilas (noeud Proxmox) - une des interfaces de gestion des machines virtuelles"
         - item:
           name: Proxmox - Pivoine
           project: interne
@@ -68,6 +68,12 @@ landscape:
           logo: marguerite.svg
           homepage_url: https://marguerite.supinfra.fr:8006
           description: "Marguerite (hyperviseur GPU) - une des interfaces de gestion des machines virtuelles"
+        - item:
+          name: Proxmox - Pavot
+          project: interne
+          logo: pavot.svg
+          homepage_url: https://pavot.supinfra.fr:8007
+          description: "Pavot - Serveur de backup Proxmox (PBS)"
     - subcategory:
       name: Documentation
       items:
